@@ -1,0 +1,31 @@
+# Runs the two install scripts on a Windows and a Linux machine at GitHub,
+# so a broken script is caught before a person runs it.
+name: Test the install scripts
+on:
+  push:
+  pull_request:
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run setup.ps1 twice
+        shell: pwsh
+        run: |
+          powershell -ExecutionPolicy Bypass -File .\setup.ps1
+          powershell -ExecutionPolicy Bypass -File .\setup.ps1
+          Get-ChildItem $HOME\.claude, $HOME\.claude\bin
+      - name: Run the checker on the README
+        shell: pwsh
+        run: python $HOME\.claude\bin\draftcheck.py README.md
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run setup.sh twice
+        run: |
+          sh ./setup.sh
+          sh ./setup.sh
+          ls -la "$HOME/.claude" "$HOME/.claude/bin"
+      - name: Run the checker on the README
+        run: python3 "$HOME/.claude/bin/draftcheck.py" README.md
