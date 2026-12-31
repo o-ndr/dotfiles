@@ -2,6 +2,9 @@
 
 Each entry: the date, the sentence as written, and the reason in plain words. Write the reason as a rule for the writer, and leave out the words Oleksandr used in the chat. The judge script reads this file as examples. Add an entry in the same turn as the callout.
 
+- 2026-12-31 | "My dictation software doesn't speak localization. I once said i18n, and it wrote HTML. Claude Code looked at the rest of the sentence and quietly worked out what I meant. Interpreters do this for a living." | Four short sentences, each with a new fact or image, make the reader stop four times, and the last one is a clever aside. Join the sentences that tell one thought, and cut the aside.
+- 2026-12-31 | "Claude Code wrote the code for all three. The questions were mine." | A closing line that hands out credit and repeats what the text already shows. Cut it and continue with the next fact.
+- 2026-12-31 | "The Spoon is a story about that." | The sentence repeats what the reader has just understood. Respect the reader: cut a line that says again what the text before it is about.
 - 2026-12-29 | "the kind you can hold against your own setup and see where you stand" | Two figures of speech in one clause. Say what the reader can do: "a localization team can score its current work and choose what to improve first".
 - 2026-12-29 | "once there is enough written here to stand on" | A figure of speech. Name the event: "after I publish the first chapters".
 - 2026-12-29 | "Conversations with people who see this from every side" | A sentence with no verb, about a thing the reader has not met. Say it in full: "The podcast will be about conversations. I want to talk with people who..."
