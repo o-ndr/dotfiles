@@ -27,10 +27,10 @@ def main():
     draft = open(sys.argv[1], encoding="utf-8").read()
     callouts = open(CALLOUTS, encoding="utf-8").read() if os.path.exists(CALLOUTS) else ""
     prompt = (
-        "You review a draft that Oleksandr will post under his own name. He has a strong sense for "
-        "text that reads as AI-generated, and he calls such sentences slop. Your job is to find the "
-        "sentences he would flag, before he sees the draft.\n\n"
-        "Read each sentence and ask the questions he asks:\n"
+        "You review a draft that Oleksandr will post under their own name. Oleksandr has a strong sense for "
+        "text that reads as AI-generated, and calls such sentences slop. Your job is to find the "
+        "sentences Oleksandr would flag, before Oleksandr sees the draft.\n\n"
+        "Read each sentence and ask the questions Oleksandr asks:\n"
         "1. What does the reader learn or do because of this sentence? If nothing, it is slop.\n"
         "2. Could this sentence move unchanged into another post, page, project or company? If yes, it is slop.\n"
         "3. Does it talk about the document itself instead of the subject? Slop.\n"
@@ -41,15 +41,15 @@ def main():
         "6. Does it present work not yet done as done? Slop.\n"
         "7. Does it break any rule in the RULES section below?\n\n"
         "Regex checks for banned words, em dashes and contrast pairs already ran, so do not report those. "
-        "Do not flag wordings listed under 'Wordings Oleksandr chose himself' in the callouts, headings, "
+        "Do not flag wordings listed under 'Wordings to leave alone' in the callouts, headings, "
         "table cells, checklist items, or a line of bare links or references. Report the sentences "
-        "he would flag, at most eight, worst first.\n\n"
-        "Report only sentences you are confident he would flag. Quote each sentence exactly as written. "
+        "Oleksandr would flag, at most eight, worst first.\n\n"
+        "Report only sentences you are confident Oleksandr would flag. Quote each sentence exactly as written. "
         "Output JSON only, no prose around it, in this shape:\n"
-        '{"hits": [{"sentence": "...", "reason": "one plain sentence, in his terms"}]}\n'
+        '{"hits": [{"sentence": "...", "reason": "one plain sentence"}]}\n'
         'With no hits, output {"hits": []}.\n\n'
         "=== RULES ===\n" + rules_section() +
-        "\n=== PAST CALLOUTS (examples of what he flags) ===\n" + callouts +
+        "\n=== PAST CALLOUTS (examples of what Oleksandr flags) ===\n" + callouts +
         "\n=== DRAFT ===\n" + draft + "\n=== END ===\n"
     )
     env = dict(os.environ)

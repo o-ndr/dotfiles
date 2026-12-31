@@ -1,33 +1,32 @@
-# Sentences Oleksandr flagged as slop, with his reason
+# Example sentences that fail the rules, with the reason
 
-Each entry: the date, the sentence as written, and the reason in plain words. Write the reason as a rule for the writer, and leave out the words Oleksandr used in the chat. The judge script reads this file as examples. Add an entry in the same turn as the callout.
-
-- 2026-12-31 | "My dictation software doesn't speak localization. I once said i18n, and it wrote HTML. Claude Code looked at the rest of the sentence and quietly worked out what I meant. Interpreters do this for a living." | Four short sentences, each with a new fact or image, make the reader stop four times, and the last one is a clever aside. Join the sentences that tell one thought, and cut the aside.
-- 2026-12-31 | "Claude Code wrote the code for all three. The questions were mine." | A closing line that hands out credit and repeats what the text already shows. Cut it and continue with the next fact.
-- 2026-12-31 | "The Spoon is a story about that." | The sentence repeats what the reader has just understood. Respect the reader: cut a line that says again what the text before it is about.
-- 2026-12-29 | "the kind you can hold against your own setup and see where you stand" | Two figures of speech in one clause. Say what the reader can do: "a localization team can score its current work and choose what to improve first".
-- 2026-12-29 | "once there is enough written here to stand on" | A figure of speech. Name the event: "after I publish the first chapters".
-- 2026-12-29 | "Conversations with people who see this from every side" | A sentence with no verb, about a thing the reader has not met. Say it in full: "The podcast will be about conversations. I want to talk with people who..."
-- 2026-12-29 | "this is the one I keep coming back to" | "This" has no noun near it. Name the thing: "I keep asking myself the same question: what part of the creative work is still mine?"
-- 2026-12-29 | "It starts from my LinkedIn posts" | The reader has not seen the posts. Explain it: "Some chapters began as short posts I wrote on LinkedIn".
-- 2026-12-29 | "mistakes and all" | A stock phrase. Write "with mistakes".
-- 2026-12-29 | "an open notebook about this question", one paragraph after the question | The reader has forgotten which question. Repeat the noun or cut the words.
-- 2026-12-29 | "coin new words and improve AI translations" | A list of tasks. Name the larger idea: "co-create with AI".
-- 2026-12-28 | "For months, this was just a page and a question" | The reader does not know which page or which question. Say what happened, or cut the sentence.
+Each entry: the date, an example sentence, and the reason in plain words. When Oleksandr flags a sentence in a draft, write an example with the same problem and general content, such as cooking, travel or music. Leave out the text of the draft and the words from the chat. Write the reason as a rule for the writer. The judge script reads this file as examples. Add an entry in the same turn as the callout.
+- 2026-12-31 | "The kitchen timer doesn't speak French. I once said ten minutes, and it set two. My sister looked at the oven and worked out what had happened. Bakers do this for a living." | Four short sentences, each with a new fact or image, make the reader stop four times, and the last one is a clever aside. Join the sentences that tell one thought, and cut the aside.
+- 2026-12-31 | "The contractor built all three rooms. The ideas were ours." | A closing line that hands out credit and repeats what the text already shows. Cut it and continue with the next fact.
+- 2026-12-31 | "The film is a story about that." | The sentence repeats what the reader has just understood. Respect the reader: cut a line that says again what the text before it is about.
+- 2026-12-29 | "the kind you can hold against your own budget and see where you stand" | Two figures of speech in one clause. Say what the reader can do: "a family can compare its spending with this list and choose what to cut first".
+- 2026-12-29 | "once there is enough recorded here to stand on" | A figure of speech. Name the event: "after I record the first episodes".
+- 2026-12-29 | "Walks with people who see the city from every side" | A sentence with no verb, about a thing the reader has not met. Say it in full: "The series will be about walks. I want to walk with people who..."
+- 2026-12-29 | "this is the one I keep coming back to" | "This" has no noun near it. Name the thing: "I keep asking myself the same question: how much of the recipe can I change?"
+- 2026-12-29 | "It starts from my newsletter columns" | The reader has not seen the columns. Explain it: "Some chapters began as short columns I wrote for a newsletter".
+- 2026-12-29 | "warts and all" | A stock phrase. Write "with its mistakes".
+- 2026-12-29 | "a diary about this question", one paragraph after the question | The reader has forgotten which question. Repeat the noun or cut the words.
+- 2026-12-29 | "water the plants and repair the fence" | A list of tasks where the reader needs the purpose. Name the larger idea: "restore the garden".
+- 2026-12-28 | "For months, this was just a drawer and a question" | The reader does not know which drawer or which question. Say what happened, or cut the sentence.
 - 2026-12-28 | "the sixth in the accidental series" | The reader does not know the series or the count. Leave out references that only the author understands.
-- 2026-12-28 | An article draft in short sentences, all in the past tense, that explained a film before quoting it | Open with the quote, vary the tense and the sentence length.
-- 2026-12-28 | "I come from the booth", "seven cases, verbs in pairs" | Too terse. "I come from the interpreter's booth", "the rich paradigm of a noun with seven grammatical cases".
-- 2026-12-28 | "Let us do little and do it really well." | The next sentence started from another angle. Neighboring sentences must follow from each other.
-- 2026-12-28 | "I build small tools with AI" | "Small" makes the work sound less than it is. Write "I build tools with AI".
-- 2026-12-27 | "which means that I help companies publish their products in languages other than English", after a job title | Do not explain a job title to the people who will read it.
-- 2026-12-28 | "all of them about language and the people who carry it" | "Carry" hides the action. Say what the people do: "the people who speak it".
-- 2026-12-28 | "He was right. There is. This is where I write it." | Four fragments in a row. Join them into one full sentence.
+- 2026-12-28 | An article draft in short sentences, all in the past tense, that explained a poem before quoting it | Open with the quote, vary the tense and the sentence length.
+- 2026-12-28 | "I come from the pit", "two suits, tricks in pairs" | Too terse. "I come from the orchestra pit", "a card game with two suits, where each player takes tricks in pairs".
+- 2026-12-28 | "Let us cook little and cook it well.", between two sentences about the price of vegetables | The sentence starts from another angle. Neighboring sentences must follow from each other.
+- 2026-12-28 | "I bake small cakes for a few friends", when the size and the number do not matter | "Small" and "few" make the work sound less than it is. Write "I bake cakes for my friends".
+- 2026-12-27 | "which means that I look after people's teeth", after the job title "dentist" | Do not explain a job title to the people who will read it.
+- 2026-12-28 | "all of them about music and the people who carry it" | "Carry" hides the action. Say what the people do: "the people who play it".
+- 2026-12-28 | "She was right. There is. This is where I keep it." | Four fragments in a row. Join them into one full sentence.
 - 2026-12-28 | "That is a season for another day." | A figure of speech with no information. Delete the sentence.
-- 2026-12-28 | "Some questions are just worth chasing on the side. This is mine." | A fragment that points at a question without naming it. Write one full sentence and name the question.
+- 2026-12-28 | "Some hills are just worth climbing on a Sunday. This is mine." | A fragment that points at a thing without naming it. Write one full sentence and name the thing.
 - 2026-12-28 | "pulls at you" | A figure of speech. Use a plain verb: "If you are curious about any of this".
-- 2026-12-27 | About page text where nearly each sentence started with "I": "I took online courses...", "I worked through exercises...", "I built my first web app..." | Vary the sentence openings. In a list of jobs or courses, start each item with the company, the course or the verb.
-- 2026-12-27 | "The work shifted from translating to building automated translation pipelines and checking their output." | "The work shifted" names no person and no action. Write who does what: "I build automated translation pipelines and check their output."
-- 2026-12-27 | "A wrong sentence gives no error message." | It describes a sentence by what it does not do. Delete it and start with the fact: "I describe how written specifications help me check a translation."
+- 2026-12-27 | A biography where nearly each sentence started with "I": "I studied...", "I worked at...", "I opened my first shop..." | Vary the sentence openings. In a list of jobs or courses, start each item with the company, the course or the verb.
+- 2026-12-27 | "The work shifted from painting walls to planning rooms and choosing materials." | "The work shifted" names no person and no action. Write who does what: "I plan rooms and choose the materials."
+- 2026-12-27 | "A wrong measurement gives no warning." | It describes a measurement by what it does not do. Delete it and start with the fact: "I describe how a written plan helps me check a measurement."
 - 2026-12-02 | "The steps are in Claude Code sessions and on eval branches" | Shorthand only a reader who knows the project can follow. The first thing a new reader sees is "eval branches" and has no way to know what that is. Introduce each term where it first appears, in plain words.
 - 2026-12-02 | "two of them need personal credentials" | No actor and no object: credentials of whom, for what. Name who needs what, or leave the sentence out.
 - 2026-12-02 | "Korean goes first." | "goes" is a short phrasal verb that hides the action; the sentence has no mechanism in it. Write what happens: Korean will be the first language to be added this way.
@@ -51,9 +50,9 @@ Each entry: the date, the sentence as written, and the reason in plain words. Wr
 - 2026-11-06 | "a sliver of the growth" | "sliver" is slop. Say "a very small share" or give the fraction.
 - 2026-11-01 | "you got lucky and you got a luxury" | Readers read slowly. Spell the idea out in two plain sentences.
 
-# Wordings Oleksandr chose himself; do not flag them
+# Wordings to leave alone
 
-- His coined words ("outcoming", "bigly") are deliberate and are part of his voice.
+- Coined words ("outcoming", "bigly") are deliberate and are part of the author's voice.
 - A trailing line of references or links has a fine shape.
 - Headings, table cells and checklist items may be clipped.
-- Text he pasted himself is kept verbatim, typos included, unless he asks for a change.
+- Text that Oleksandr pasted is kept verbatim, typos included, unless Oleksandr asks for a change.
