@@ -25,6 +25,7 @@ RULES = [
  ("the honest part", r"\b(honest(ly)?\b.{0,10}(part|truth|answer))|to be honest"),
  ("x is real", r"\bis real\b"),
  ("metadiscourse", r"\b(the key point|the important thing|what matters|the real question|the useful question|the right question|in other words|as you can see|this distinction matters|worth noting|it is worth|note that)\b"),
+ ("restated point", r"\b(is|was) (a |an )?((story|piece|post|text|article|chapter) )?about (that|this)\b|\bthat is what .{3,40} is about\b"),
  ("cleft sentence", r"^\s*(-\s*)?(\*\*)?What (differs|changed|makes|matters) "),
  ("so opener", r"^\s*(-\s*)?So,? "),
  ("filler clause", r"\b(in a minute of reading|in a few seconds|at a glance|in plain sight|in one place|costs nothing|for free|free of charge|the free \w+)\b"),
